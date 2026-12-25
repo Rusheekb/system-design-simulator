@@ -36,6 +36,13 @@ npm test          # run the simulation tests
 The production build uses relative paths, so `dist/` can be served from any
 static host or subfolder.
 
+## Deploy
+
+`.github/workflows/deploy.yml` tests, builds and publishes the app to GitHub
+Pages on every push to `main`. It needs one setting: in the repository's
+Settings, under Pages, set Source to **GitHub Actions**. Pull requests run the
+tests and build only.
+
 ## Sample architectures
 
 | Sample | What it teaches |
